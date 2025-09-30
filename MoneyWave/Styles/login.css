@@ -1,0 +1,111 @@
+body {
+    font-family: 'Tilt Prism', sans-serif;
+    background-color: #ffffff; 
+    margin: 0;
+    padding: 0;
+    color: black; 
+}
+.navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+.navbar a {
+    margin: 0 15px;
+    color: #125A66; 
+    text-decoration: none;
+    font-weight: bold;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    background-color: #125A66; 
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    max-width: 900px;
+    width: 100%;
+}
+.logo {
+    max-width: 400px;
+    height: auto;
+}
+.form-container {
+    flex: 1;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.form-group {
+    margin-bottom: 20px;
+    width: 100%;
+}
+.form-control {
+    border-radius: 8px;
+    background-color: white; 
+    color: #125A66; 
+    width: 100%;
+}
+.btn-primary {
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 18px;
+}
+.text-center {
+    text-align: center;
+    color: white; 
+}
+.text-center a {
+    color: #00ccff; 
+    text-decoration: none;
+}
+.text-center a:hover {
+    text-decoration: underline;
+}
+.centered-text {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.logo {
+max-width: 400px;
+height: auto;
+animation: fadeInUp 1s ease-in-out;
+}
+
+.welcome {
+animation: fadeInDown 1s ease-in-out;
+}
+
+.slogan {
+animation: fadeInUp 1s ease-in-out;
+}
+
+@keyframes fadeInUp {
+from {
+    opacity: 0;
+    transform: translateY(20px);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
+
+@keyframes fadeInDown {
+from {
+    opacity: 0;
+    transform: translateY(-20px);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
